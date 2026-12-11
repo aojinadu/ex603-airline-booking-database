@@ -1,5 +1,7 @@
 -- ============================================================
 -- Task 4.1: Measure the platform
+-- Question: What does the platform look like in totals and per flight,
+-- and which flights have enough bookings for their no-show rate to count?
 -- Theme: Airline Booking (actor = passengers, producer = flights,
 --        event = bookings, metric = fare_paid)
 -- Run against: ex603_data loaded from airline.sql

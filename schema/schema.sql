@@ -1,7 +1,7 @@
 -- =================================================================
--- EX 603 Assignment 2 — schema.sql
--- Theme: <your theme>
--- Author: <your name>
+-- EX 603 Assignment 2: schema.sql
+-- Theme: Airline Booking (Theme 5)
+-- Author: Ayotola O. Jinadu
 -- Target: PostgreSQL 14+
 -- =================================================================
 -- Reset. Reverse creation order, so no dependency blocks a drop.

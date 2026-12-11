@@ -1,5 +1,7 @@
 -- ============================================================
 -- Task 4.2: Build the breakdown leadership asked for
+-- Question: How does the no-show rate break down by flight and region,
+-- and which flights sit far from the platform baseline?
 -- Theme: Airline Booking (producer = flights, event = bookings)
 -- Run against: ex603_data loaded from airline.sql
 --

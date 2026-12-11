@@ -1,0 +1,9 @@
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Local environment and secrets
+.env
+*.env

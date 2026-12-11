@@ -3,7 +3,7 @@
 **Theme 5: Airline Booking**
 **Target DBMS:** PostgreSQL 14+ \
 **Script:** `schema/schema.sql`\
-**Author:** _Ayotola O. Jiandu_
+**Author:** _Ayotola O. Jinadu_
 
 Role mapping used throughout this document:
 

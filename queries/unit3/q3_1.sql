@@ -1,5 +1,7 @@
 -- ============================================================
 -- Task 3.1: Establish what the data contains
+-- Question: What does the booking data actually contain (statuses,
+-- reasons, fares, missing values) before we trust any dashboard figure?
 -- Theme: Airline Booking (producer = flights, event = bookings)
 -- Run against: ex603_data loaded from airline.sql
 -- ============================================================

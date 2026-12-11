@@ -1,6 +1,7 @@
 -- =================================================================
--- EX 603 Assignment 2 — select-all-tables.sql
--- Connection: horilla@localhost   Database: bu_bootstrap   Schema: public
+-- EX 603 Assignment 2: select-all-tables.sql
+-- Question: Did every table in schema/schema.sql get created, and what
+-- does each one hold?
 -- Target: PostgreSQL 14+
 --
 -- SELECT * over the five tables created by schema/schema.sql,

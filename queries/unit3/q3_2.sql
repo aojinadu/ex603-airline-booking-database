@@ -1,5 +1,7 @@
 -- ============================================================
 -- Task 3.2: Find the bug
+-- Question: Why does the dashboard say about half of bookings are no-shows,
+-- and what is the real rate once the NULL bug is fixed?
 -- ============================================================
 
 -- ------------------------------------------------------------
@@ -16,6 +18,7 @@ WHERE cancellation_reason <> 'Passenger cancelled';
 -- Returns 26.
 
 -- 3.2A-2 The dashboard's rate, reproduced with the broken filter.
+
 SELECT COUNT(*) FILTER (WHERE cancellation_reason = 'Passenger no show') AS no_shows,
        COUNT(*) AS bookings_in_denominator,
        ROUND(100.0 * COUNT(*) FILTER (WHERE cancellation_reason = 'Passenger no show')

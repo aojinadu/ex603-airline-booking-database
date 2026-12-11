@@ -1,0 +1,53 @@
+erDiagram
+    PASSENGERS ||--o{ BOOKINGS : "makes"
+    FLIGHTS ||--o{ BOOKINGS : "is booked on"
+    FLIGHTS ||--o{ FLIGHT_ROUTES : "serves"
+    AIRPORTS ||--o{ FLIGHT_ROUTES : "is served by"
+    FLIGHTS ||--o{ FLIGHT_SERVICES : "offers"
+    PASSENGERS |o--o{ PASSENGERS : "referred by"
+
+    PASSENGERS {
+        int passenger_id PK
+        varchar passenger_name
+        date signup_date
+        varchar home_country
+        varchar email UK
+        int referred_by FK
+        boolean is_active
+    }
+    FLIGHTS {
+        int flight_id PK
+        varchar flight_number
+        date first_scheduled_on
+        varchar origin_country
+        varchar tail_number UK
+        smallint seat_capacity
+        boolean is_active
+    }
+    BOOKINGS {
+        bigint booking_id PK
+        int passenger_id FK
+        int flight_id FK
+        timestamp booked_at
+        timestamp checked_in_at
+        varchar booking_country
+        decimal fare_paid
+        decimal bags_kg
+        decimal fare_multiplier
+        varchar booking_status
+        varchar cancellation_reason
+    }
+    AIRPORTS {
+        int airport_id PK
+        varchar iata_code UK
+        varchar airport_name
+    }
+    FLIGHT_ROUTES {
+        int flight_id PK,FK
+        int airport_id PK,FK
+        date effective_from
+    }
+    FLIGHT_SERVICES {
+        int flight_id PK,FK
+        char service_code PK
+    }
